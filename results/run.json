@@ -1,0 +1,35 @@
+{
+  "source_files": {
+    "Value-and-Momentum-Everywhere-Factors-Monthly.xlsx": {
+      "sha256": "c17d8e4a28231c53bb0931aa5355037b25ec7d641a7b21ff1c4f26bd441d14dd",
+      "first_file_month": "1972-01",
+      "last_file_month": "2025-09"
+    },
+    "Value-and-Momentum-Everywhere-Portfolios-Monthly.xlsx": {
+      "sha256": "9bf5e50497716afefc3e2422ec06674c1ad47e2ffa2344e840a6be7c13409caf",
+      "first_file_month": "1967-02",
+      "last_file_month": "2025-09"
+    },
+    "Developed_3_Factors_CSV.zip": {
+      "sha256": "3f99cfdeddd1914e3d8f84ce51d775aeed3e98ed0c290957e88f4df9912f8a23",
+      "first_file_month": "1990-07",
+      "last_file_month": "2026-09"
+    }
+  },
+  "bootstrap_replications": 1999,
+  "seed": 51937,
+  "common_first_month": "1990-07",
+  "common_last_month": "2025-01",
+  "common_months": 415,
+  "forecast_first_month": "2013-07",
+  "python": "3.13.2",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "return_units": "decimal in estimates/forecast columns; basis points in fields ending in _bp"
+}

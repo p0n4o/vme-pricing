@@ -1,0 +1,9 @@
+target_market,family,source_markets,foreign_factor_markets,target_portfolios,source_portfolios
+US,Equity,UK EU JP EQ,FX FI CM,6,24
+UK,Equity,US EU JP EQ,FX FI CM,6,24
+EU,Equity,US UK JP EQ,FX FI CM,6,24
+JP,Equity,US UK EU EQ,FX FI CM,6,24
+EQ,Equity,US UK EU JP,FX FI CM,6,24
+FX,Non-equity,FI CM,US UK EU JP EQ,6,12
+FI,Non-equity,FX CM,US UK EU JP EQ,6,12
+CM,Non-equity,FX FI,US UK EU JP EQ,6,12
